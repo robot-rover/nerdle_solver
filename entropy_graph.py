@@ -22,7 +22,7 @@ for idx, move in enumerate(moves):
     move_data = data[data[:,0] == move, :]
     ihist, ibins = np.histogram(move_data[:,2], bins=NUM_BINS, density=True)
     axs[1,idx].hist(ibins[:-1], ibins, weights=ihist*(ibins[1]-ibins[0]), edgecolor='k')
-    axs[1,idx].set_title(f'Guess {idx}: Information Gained')
+    axs[1,idx].set_title(f'Guess {idx+1}: Information Gained')
     axs[1,idx].set_xlabel("Entropy (bits)")
     axs[1,idx].set_ylabel("Probability")
 

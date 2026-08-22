@@ -35,7 +35,7 @@ if __name__ == "__main__":
     x_draw = np.linspace(bins[0], bins[-1], 100)
     y_draw = regression[1] * np.log(x_draw) + regression[0]
 
-    f, axs = plt.subplots(3,1, sharex='col')
+    f, axs = plt.subplots(3,1, sharex='col', figsize=(6.4,6.4))
     f.suptitle("Remaining Uncertainty")
 
     for i in range(3):
